@@ -1,12 +1,12 @@
-# PaiCLI Python Parity
+# FishCLI Python Parity
 
 This file tracks the Python port against the existing Java and TypeScript implementations.
 
 ## Implemented
 
 - CLI:
-  - `paicli`
-  - `paicli -p`
+  - `fishcli`
+  - `fishcli -p`
   - `--provider`
   - `--model`
   - `--plain`
@@ -14,8 +14,8 @@ This file tracks the Python port against the existing Java and TypeScript implem
   - `--worker-mode react|plan`
   - `--json` usage/cost output
   - `--cwd`
-  - `paicli doctor`
-  - `paicli serve --http --port <port>`
+  - `fishcli doctor`
+  - `fishcli serve --http --port <port>`
 - REPL:
   - `/help`
   - `/clear`
@@ -78,15 +78,15 @@ This file tracks the Python port against the existing Java and TypeScript implem
   - HITL approval
   - JSONL AuditLog
 - Memory:
-  - static project memory files `AGENTS.md`, `PAI.md`, `.paicli/PAI.md`, local variants
+  - static project memory files `AGENTS.md`, `FISH.md`, `.fishcli/FISH.md`, local variants
   - governed SQLite dynamic memory with metadata, normalized deduplication, TTL, quota, access tracking, and relevance recall
   - automatic request-specific Top-K recall plus model-initiated `search_memory`
   - bounded short-term history and deterministic context compression
   - cache-friendly static Prompt plus per-request dynamic Prompt
 - Skills:
   - built-in/user/project skill layers
-  - user/project `.paicli/skills/*/SKILL.md`
-  - `~/.paicli/skills.json` disabled-state store
+  - user/project `.fishcli/skills/*/SKILL.md`
+  - `~/.fishcli/skills.json` disabled-state store
   - `load_skill` with one-shot SkillContextBuffer injection
   - current-query next-turn Skill injection (no one-request delay)
   - name/description/tag Top-K matcher with Chinese n-gram support
@@ -104,9 +104,9 @@ This file tracks the Python port against the existing Java and TypeScript implem
   - dynamic `mcp__server__tool` registration
   - virtual resource tools
   - virtual prompt tools
-  - `paicli mcp init-chrome`
-  - `paicli mcp list`
-  - PaiCLI MCP server over stdio/http for built-in tools
+  - `fishcli mcp init-chrome`
+  - `fishcli mcp list`
+  - FishCLI MCP server over stdio/http for built-in tools
 - Chrome DevTools MCP:
   - project/user config writer for `npx chrome-devtools-mcp@latest`
   - `--browser-url`
@@ -125,7 +125,7 @@ This file tracks the Python port against the existing Java and TypeScript implem
   - SQLite durable task queue
   - task modes `react|plan|team`
   - atomic claim, project scope, lease/heartbeat recovery, and cancellation-safe completion
-  - standalone `paicli worker`
+  - standalone `fishcli worker`
   - persisted Runtime thread history
 - Snapshot:
   - `pre-turn` / `post-turn`
@@ -167,7 +167,7 @@ uv run --extra dev ruff check .
 uv run --extra dev ruff format --check .
 uv run --extra dev python -m pytest
 uv build
-uv run paicli --help
-uv run paicli doctor --cwd .
-uv run paicli mcp serve --transport http --port 3999
+uv run fishcli --help
+uv run fishcli doctor --cwd .
+uv run fishcli mcp serve --transport http --port 3999
 ```

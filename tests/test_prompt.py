@@ -2,11 +2,11 @@ from __future__ import annotations
 
 import asyncio
 
-from paicli.agent import QueryEngine
-from paicli.config import load_config
-from paicli.memory import MemoryManager
-from paicli.prompt import PromptAssembler
-from paicli.tools import ToolRegistry
+from fishcli.agent import QueryEngine
+from fishcli.config import load_config
+from fishcli.memory import MemoryManager
+from fishcli.prompt import PromptAssembler
+from fishcli.tools import ToolRegistry
 
 
 class CapturingClient:

@@ -1,7 +1,7 @@
 from __future__ import annotations
 
-from paicli.context import ContextBudget, ContextWindowManager, estimate_text_tokens
-from paicli.types import Message
+from fishcli.context import ContextBudget, ContextWindowManager, estimate_text_tokens
+from fishcli.types import Message
 
 
 def test_context_under_threshold_is_unchanged():

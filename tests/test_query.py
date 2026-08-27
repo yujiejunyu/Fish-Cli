@@ -3,11 +3,11 @@ from __future__ import annotations
 import asyncio
 from typing import Any
 
-from paicli.agent import QueryEngine
-from paicli.config import load_config
-from paicli.skill import SkillRegistry
-from paicli.tools import ToolRegistry, get_builtin_tools
-from paicli.types import Message
+from fishcli.agent import QueryEngine
+from fishcli.config import load_config
+from fishcli.skill import SkillRegistry
+from fishcli.tools import ToolRegistry, get_builtin_tools
+from fishcli.types import Message
 
 
 class FakeClient:

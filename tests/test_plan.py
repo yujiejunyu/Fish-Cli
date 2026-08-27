@@ -3,10 +3,10 @@ from __future__ import annotations
 import asyncio
 from typing import Any
 
-from paicli.agent import PlanExecuteAgent
-from paicli.config import load_config
-from paicli.plan import ExecutionPlan, Planner, Task, TaskType
-from paicli.tools import ToolRegistry, get_builtin_tools
+from fishcli.agent import PlanExecuteAgent
+from fishcli.config import load_config
+from fishcli.plan import ExecutionPlan, Planner, Task, TaskType
+from fishcli.tools import ToolRegistry, get_builtin_tools
 
 
 def test_execution_plan_exposes_dag_batches():

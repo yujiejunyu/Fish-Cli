@@ -8,5 +8,5 @@ __pycache__/
 .ruff_cache/
 dist/
 build/
-.paicli/
+.fishcli/
 /.playwright-cli

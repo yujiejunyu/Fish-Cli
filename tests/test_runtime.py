@@ -2,9 +2,9 @@ from __future__ import annotations
 
 import threading
 
-from paicli.config import load_config
-from paicli.runtime import DurableTaskManager
-from paicli.runtime.api import RuntimeApiServer, _engine_events
+from fishcli.config import load_config
+from fishcli.runtime import DurableTaskManager
+from fishcli.runtime.api import RuntimeApiServer, _engine_events
 
 
 def test_durable_task_lifecycle(tmp_path):

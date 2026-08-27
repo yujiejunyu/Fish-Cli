@@ -6,12 +6,12 @@ import json
 import httpx
 import pytest
 
-from paicli.agent import Agent
-from paicli.config import LlmConfig, PaiCliConfig, load_config
-from paicli.llm import calculate_cost, create_llm_client, get_builtin_price_profile
-from paicli.llm.openai_compatible import OpenAICompatibleClient
-from paicli.tools import ToolRegistry
-from paicli.types import Message, Usage
+from fishcli.agent import Agent
+from fishcli.config import FishCliConfig, LlmConfig, load_config
+from fishcli.llm import calculate_cost, create_llm_client, get_builtin_price_profile
+from fishcli.llm.openai_compatible import OpenAICompatibleClient
+from fishcli.tools import ToolRegistry
+from fishcli.types import Message, Usage
 
 
 def test_streaming_payload_requests_usage() -> None:
@@ -66,9 +66,9 @@ def test_agent_propagates_connection_error_without_raising(tmp_path, monkeypatch
         request = httpx.Request("POST", "https://api.deepseek.com/v1/chat/completions")
         raise httpx.ConnectError("temporary connection failure", request=request)
 
-    monkeypatch.setattr("paicli.agent.agent.SnapshotService", NoopSnapshotService)
+    monkeypatch.setattr("fishcli.agent.agent.SnapshotService", NoopSnapshotService)
     monkeypatch.setattr(httpx.AsyncClient, "stream", fail_stream)
-    config = PaiCliConfig()
+    config = FishCliConfig()
     config.llm.api_key = "key"
     config.memory.long_term_db_path = str(tmp_path / "memory.db")
     agent = Agent(
@@ -178,7 +178,7 @@ def test_uncategorized_legacy_input_uses_cache_miss_price() -> None:
 
 
 def test_unknown_model_context_and_prices_can_be_configured(tmp_path) -> None:
-    project_config = tmp_path / ".paicli" / "config.json"
+    project_config = tmp_path / ".fishcli" / "config.json"
     project_config.parent.mkdir(parents=True)
     project_config.write_text(
         json.dumps(

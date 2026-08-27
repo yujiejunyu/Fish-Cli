@@ -2,10 +2,10 @@ from __future__ import annotations
 
 import asyncio
 
-from paicli.config import load_config
-from paicli.tools import ToolRegistry, get_builtin_tools
-from paicli.tools.base import ToolContext
-from paicli.tools.builtins import save_memory, search_memory
+from fishcli.config import load_config
+from fishcli.tools import ToolRegistry, get_builtin_tools
+from fishcli.tools.base import ToolContext
+from fishcli.tools.builtins import save_memory, search_memory
 
 
 def test_read_write_file_tool(tmp_path, monkeypatch):

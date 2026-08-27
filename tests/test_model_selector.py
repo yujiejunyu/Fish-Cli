@@ -5,11 +5,11 @@ from types import SimpleNamespace
 
 import pytest
 
-from paicli.config import load_config
-from paicli.entrypoints.model_selector import ModelSelectorState
-from paicli.entrypoints.repl import _activate_model
-from paicli.llm import create_llm_client
-from paicli.llm.model_profiles import (
+from fishcli.config import load_config
+from fishcli.entrypoints.model_selector import ModelSelectorState
+from fishcli.entrypoints.repl import _activate_model
+from fishcli.llm import create_llm_client
+from fishcli.llm.model_profiles import (
     DEFAULT_MODEL_PROFILES,
     CustomModelStore,
     ModelProfile,
@@ -127,7 +127,7 @@ def test_activate_model_rebuilds_live_client_without_restart(tmp_path, monkeypat
     assert agent.llm_client.api_key == "glm-secret"
     assert config.llm.base_url == "https://open.bigmodel.cn/api/paas/v4"
     assert renderer.context_window == 200_000
-    assert "You are PaiCLI" in agent.system_prompt
+    assert "You are FishCLI" in agent.system_prompt
 
 
 def test_glm_startup_uses_official_zai_api_key_and_context(tmp_path, monkeypatch):
@@ -135,8 +135,8 @@ def test_glm_startup_uses_official_zai_api_key_and_context(tmp_path, monkeypatch
     config = load_config(
         project_root=tmp_path,
         env={
-            "PAICLI_PROVIDER": "glm",
-            "PAICLI_MODEL": "glm-5.2",
+            "FISHCLI_PROVIDER": "glm",
+            "FISHCLI_MODEL": "glm-5.2",
             "ZAI_API_KEY": "official-key",
         },
     )

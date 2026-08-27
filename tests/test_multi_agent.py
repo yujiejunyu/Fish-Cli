@@ -3,7 +3,7 @@ from __future__ import annotations
 import asyncio
 from typing import Any
 
-from paicli.agent.orchestrator import (
+from fishcli.agent.orchestrator import (
     AgentMessage,
     AgentMessageType,
     AgentOrchestrator,
@@ -12,8 +12,8 @@ from paicli.agent.orchestrator import (
     StepStatus,
     SubAgent,
 )
-from paicli.config import load_config
-from paicli.tools import ToolRegistry, get_builtin_tools
+from fishcli.config import load_config
+from fishcli.tools import ToolRegistry, get_builtin_tools
 
 
 def test_orchestrator_parses_steps_and_review_output(tmp_path, monkeypatch):
@@ -103,7 +103,7 @@ def test_subagent_can_delegate_its_task_to_plan_execute(tmp_path, monkeypatch):
             "total_turns": 3,
         }
 
-    monkeypatch.setattr("paicli.agent.plan_execute.PlanExecuteAgent.run", fake_plan_run)
+    monkeypatch.setattr("fishcli.agent.plan_execute.PlanExecuteAgent.run", fake_plan_run)
 
     result = asyncio.run(worker.execute(AgentMessage.task("test", "complex task"), mode="plan"))
 
