@@ -1,3 +1,6 @@
+# @author yujun
+# 文件职责：内置文件工具与记忆/技能工具的单元测试。
+
 from __future__ import annotations
 
 import asyncio

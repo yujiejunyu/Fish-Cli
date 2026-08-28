@@ -1,3 +1,6 @@
+# @author yujun
+# 文件职责：工具注册表：工具的注册、查询与定义导出。
+
 from __future__ import annotations
 
 from fishcli.tools.base import Tool

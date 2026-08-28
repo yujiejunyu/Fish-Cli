@@ -1,3 +1,6 @@
+# @author yujun
+# 文件职责：内置工具集：文件读写、命令执行、记忆、技能、快照、网络搜索等工具定义。
+
 from __future__ import annotations
 
 import asyncio

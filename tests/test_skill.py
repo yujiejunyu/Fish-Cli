@@ -1,3 +1,6 @@
+# @author yujun
+# 文件职责：技能注册表、匹配器与上下文缓冲的单元测试。
+
 from __future__ import annotations
 
 import asyncio

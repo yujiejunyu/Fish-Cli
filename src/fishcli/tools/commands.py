@@ -1,3 +1,6 @@
+# @author yujun
+# 文件职责：命令执行：封装子进程命令的运行、超时、输出截断与结果汇总。
+
 from __future__ import annotations
 
 import asyncio

@@ -1,3 +1,6 @@
+# @author yujun
+# 文件职责：单轮查询执行器：组装提示词、调用 LLM、驱动 ReAct 工具循环并产出流式事件。
+
 from __future__ import annotations
 
 import json

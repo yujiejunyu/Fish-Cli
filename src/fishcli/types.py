@@ -1,3 +1,6 @@
+# @author yujun
+# 文件职责：公共类型定义：消息、用量统计、查询结果等核心数据类型。
+
 from __future__ import annotations
 
 from dataclasses import dataclass, field

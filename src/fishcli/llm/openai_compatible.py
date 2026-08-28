@@ -1,3 +1,6 @@
+# @author yujun
+# 文件职责：OpenAI 兼容客户端：通过 httpx 调用 chat/completions 流式接口，解析用量并计算费用。
+
 from __future__ import annotations
 
 import json

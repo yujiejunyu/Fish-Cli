@@ -1,3 +1,6 @@
+# @author yujun
+# 文件职责：路径守卫与命令守卫安全策略的单元测试。
+
 from __future__ import annotations
 
 import pytest

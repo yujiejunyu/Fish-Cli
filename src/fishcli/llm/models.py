@@ -1,3 +1,6 @@
+# @author yujun
+# 文件职责：已知模型注册表：汇总内置模型清单供展示与选择（如 /model list）。
+
 """models.py — Central registry of known models for display and selection.
 
 Provides a curated built-in list of models aggregated from across the codebase

@@ -1,3 +1,6 @@
+# @author yujun
+# 文件职责：富文本渲染器：基于 Rich 渲染流式文本、思考过程、工具调用、计划状态与 Token 用量。
+
 from __future__ import annotations
 
 import json

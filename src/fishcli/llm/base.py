@@ -1,3 +1,6 @@
+# @author yujun
+# 文件职责：LLM 客户端抽象协议（LlmClient），定义 chat 与费用计算接口。
+
 from __future__ import annotations
 
 from collections.abc import AsyncIterator

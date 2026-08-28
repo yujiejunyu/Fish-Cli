@@ -1,3 +1,6 @@
+# @author yujun
+# 文件职责：文件操作纯逻辑：读取、写入、编辑、列出、glob、搜索等可复用函数。
+
 """file_ops.py — Encapsulated file operations for the terminal agent.
 
 Provides pure, reusable functions for reading, writing, editing, listing,

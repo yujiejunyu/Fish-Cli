@@ -1,3 +1,6 @@
+# @author yujun
+# 文件职责：编程 SDK：提供 create_default_engine() 快速创建查询引擎。
+
 from __future__ import annotations
 
 from pathlib import Path

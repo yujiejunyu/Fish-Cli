@@ -1,3 +1,6 @@
+# @author yujun
+# 文件职责：快照服务：为项目目录创建/恢复阶段性快照。
+
 from __future__ import annotations
 
 import hashlib

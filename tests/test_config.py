@@ -1,3 +1,6 @@
+# @author yujun
+# 文件职责：配置加载优先级与供应商专属 API Key 的单元测试。
+
 from __future__ import annotations
 
 import json

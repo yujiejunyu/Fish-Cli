@@ -1,3 +1,6 @@
+# @author yujun
+# 文件职责：上下文窗口管理器：估算 Token，在预算内压缩历史消息并保留最近的工具调用对。
+
 from __future__ import annotations
 
 import json

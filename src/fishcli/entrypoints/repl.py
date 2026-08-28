@@ -1,3 +1,6 @@
+# @author yujun
+# 文件职责：交互式 REPL：斜杠命令、历史记录、权限模式切换、富文本渲染等终端交互逻辑。
+
 from __future__ import annotations
 
 import json

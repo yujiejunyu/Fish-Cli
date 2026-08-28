@@ -1,3 +1,6 @@
+# @author yujun
+# 文件职责：快照创建与恢复的单元测试。
+
 from __future__ import annotations
 
 from fishcli.snapshot import SnapshotService

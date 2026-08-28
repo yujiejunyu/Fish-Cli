@@ -1,3 +1,6 @@
+# @author yujun
+# 文件职责：图片引用解析与视觉模型消息构造的单元测试。
+
 from __future__ import annotations
 
 from PIL import Image

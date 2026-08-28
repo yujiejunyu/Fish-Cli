@@ -1,3 +1,6 @@
+# @author yujun
+# 文件职责：MCP 服务端：以 stdio/HTTP 方式暴露内置工具（tools/list、tools/call）。
+
 from __future__ import annotations
 
 import asyncio

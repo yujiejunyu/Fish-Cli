@@ -1,3 +1,6 @@
+# @author yujun
+# 文件职责：模型选择器：基于 prompt_toolkit 的 TUI，支持默认/自定义模型列表的浏览、添加与删除。
+
 from __future__ import annotations
 
 from dataclasses import dataclass, field

@@ -1,3 +1,6 @@
+# @author yujun
+# 文件职责：计划数据模型：任务、任务状态、执行计划及 DAG 批次推导。
+
 from __future__ import annotations
 
 import time

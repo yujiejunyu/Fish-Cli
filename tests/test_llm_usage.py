@@ -1,3 +1,6 @@
+# @author yujun
+# 文件职责：LLM 流式调用、用量解析、错误处理与定价计算的单元测试。
+
 from __future__ import annotations
 
 import asyncio

@@ -1,3 +1,6 @@
+# @author yujun
+# 文件职责：网页搜索：调用 DuckDuckGo HTML 接口并解析搜索结果。
+
 from __future__ import annotations
 
 import html

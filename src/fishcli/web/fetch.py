@@ -1,3 +1,6 @@
+# @author yujun
+# 文件职责：网页抓取：校验公网 URL、抓取页面并提取纯文本。
+
 from __future__ import annotations
 
 import html

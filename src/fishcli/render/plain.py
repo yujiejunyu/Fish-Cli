@@ -1,3 +1,6 @@
+# @author yujun
+# 文件职责：纯文本渲染器：将流式事件原样输出到终端。
+
 from __future__ import annotations
 
 import sys

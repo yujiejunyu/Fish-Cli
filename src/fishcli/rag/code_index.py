@@ -1,3 +1,6 @@
+# @author yujun
+# 文件职责：代码索引：将工作区代码文本建立 SQLite 索引，支持关键词搜索。
+
 from __future__ import annotations
 
 import sqlite3

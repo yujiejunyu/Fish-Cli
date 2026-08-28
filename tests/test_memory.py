@@ -1,3 +1,6 @@
+# @author yujun
+# 文件职责：长期记忆存储、去重、召回、配额与过期清理的单元测试。
+
 from __future__ import annotations
 
 import sqlite3

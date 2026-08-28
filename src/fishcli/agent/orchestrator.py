@@ -1,3 +1,6 @@
+# @author yujun
+# 文件职责：多智能体编排器：实现 planner→workers→reviewer 的团队协作流程、子任务派发与评审反馈。
+
 from __future__ import annotations
 
 import asyncio

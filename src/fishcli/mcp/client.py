@@ -1,3 +1,6 @@
+# @author yujun
+# 文件职责：MCP 客户端管理器：加载 MCP 服务器配置，将远程工具注册为本地 Tool。
+
 from __future__ import annotations
 
 import json

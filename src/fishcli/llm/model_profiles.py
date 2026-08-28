@@ -1,3 +1,6 @@
+# @author yujun
+# 文件职责：模型画像：内置默认模型档案、自定义模型持久化存储与激活逻辑。
+
 from __future__ import annotations
 
 import json

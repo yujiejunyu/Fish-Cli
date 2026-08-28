@@ -1,3 +1,6 @@
+# @author yujun
+# 文件职责：Runtime HTTP API 服务：提供会话式问答、任务提交/查询/取消等接口。
+
 from __future__ import annotations
 
 import asyncio

@@ -1,3 +1,6 @@
+# @author yujun
+# 文件职责：模型选择器 TUI 状态切换与自定义模型存储的单元测试。
+
 from __future__ import annotations
 
 import stat

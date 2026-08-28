@@ -1,3 +1,6 @@
+# @author yujun
+# 文件职责：提示词组装器：构建缓存友好的静态前缀与请求相关的动态后缀（含记忆召回）。
+
 from __future__ import annotations
 
 from datetime import datetime

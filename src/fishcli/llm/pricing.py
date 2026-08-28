@@ -1,3 +1,6 @@
+# @author yujun
+# 文件职责：定价与计费：内置 DeepSeek 等模型价格档案，计算每次调用的成本明细。
+
 from __future__ import annotations
 
 from collections.abc import Mapping

@@ -1,3 +1,6 @@
+# @author yujun
+# 文件职责：LLM 客户端工厂：按 provider 与模型配置创建 OpenAI 兼容客户端，内置各厂商 base_url 与上下文窗口。
+
 from __future__ import annotations
 
 from fishcli.config import LlmConfig

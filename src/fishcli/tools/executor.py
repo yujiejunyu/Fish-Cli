@@ -1,3 +1,6 @@
+# @author yujun
+# 文件职责：工具执行器：并发调度只读工具、串行执行其余工具，并记录审计日志。
+
 from __future__ import annotations
 
 import asyncio

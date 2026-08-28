@@ -1,3 +1,6 @@
+# @author yujun
+# 文件职责：MCP 配置：服务器规格定义、JSON 配置加载及 Chrome DevTools 配置生成。
+
 from __future__ import annotations
 
 import json

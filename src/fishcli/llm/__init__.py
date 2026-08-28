@@ -1,3 +1,6 @@
+# @author yujun
+# 文件职责：llm 子包入口，导出 LLM 客户端工厂与计费相关公共 API。
+
 from fishcli.llm.factory import create_llm_client
 from fishcli.llm.openai_compatible import OpenAICompatibleClient
 from fishcli.llm.pricing import (

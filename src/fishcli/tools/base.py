@@ -1,3 +1,6 @@
+# @author yujun
+# 文件职责：工具基座：定义 Tool、ToolContext、ToolResult 等核心数据结构与危险等级。
+
 from __future__ import annotations
 
 import asyncio

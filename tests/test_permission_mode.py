@@ -1,3 +1,6 @@
+# @author yujun
+# 文件职责：自动权限模式下工具审批行为的单元测试。
+
 from __future__ import annotations
 
 import asyncio

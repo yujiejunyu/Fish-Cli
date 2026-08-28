@@ -1,3 +1,6 @@
+# @author yujun
+# 文件职责：启动装配：根据配置构建内置工具注册表，并可选择加载 MCP 工具。
+
 from __future__ import annotations
 
 from fishcli.config import FishCliConfig

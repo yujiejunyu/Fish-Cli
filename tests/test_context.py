@@ -1,3 +1,6 @@
+# @author yujun
+# 文件职责：上下文压缩、Token 估算与边界行为的单元测试。
+
 from __future__ import annotations
 
 from fishcli.context import ContextBudget, ContextWindowManager, estimate_text_tokens

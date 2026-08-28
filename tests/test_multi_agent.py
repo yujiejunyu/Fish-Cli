@@ -1,3 +1,6 @@
+# @author yujun
+# 文件职责：多智能体编排（并行 worker、评审、嵌套计划）的单元测试。
+
 from __future__ import annotations
 
 import asyncio

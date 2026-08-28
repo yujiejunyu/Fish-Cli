@@ -1,3 +1,6 @@
+# @author yujun
+# 文件职责：路径守卫：限制文件工具仅能访问当前工作区目录树。
+
 from __future__ import annotations
 
 from pathlib import Path

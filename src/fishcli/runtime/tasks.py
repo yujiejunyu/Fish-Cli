@@ -1,3 +1,6 @@
+# @author yujun
+# 文件职责：持久化任务队列：SQLite 支撑的原子领取、租约与可取消任务生命周期管理。
+
 from __future__ import annotations
 
 import sqlite3

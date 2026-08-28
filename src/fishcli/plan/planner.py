@@ -1,3 +1,6 @@
+# @author yujun
+# 文件职责：任务规划器：调用 LLM 将用户目标拆解为可并行执行的 DAG 任务计划。
+
 from __future__ import annotations
 
 import json

@@ -1,3 +1,6 @@
+# @author yujun
+# 文件职责：轻量诊断：通过 py_compile 对 Python 文件做语法检查并返回错误信息。
+
 from __future__ import annotations
 
 import py_compile

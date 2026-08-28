@@ -1,3 +1,6 @@
+# @author yujun
+# 文件职责：核心终端 Agent（受 Claude Code 启发）：集成 LLM 与工具系统，支持 react/plan/team 三种执行模式并流式输出事件。
+
 """agent.py — Core terminal Agent inspired by Claude Code.
 
 Integrates LLM API, parses natural-language instructions, schedules command

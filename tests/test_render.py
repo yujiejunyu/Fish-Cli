@@ -1,3 +1,6 @@
+# @author yujun
+# 文件职责：富文本渲染器各类事件渲染行为的单元测试。
+
 from __future__ import annotations
 
 import asyncio

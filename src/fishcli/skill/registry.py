@@ -1,3 +1,6 @@
+# @author yujun
+# 文件职责：技能注册表：加载项目/用户技能，基于词法信号匹配技能并管理技能状态。
+
 from __future__ import annotations
 
 import json

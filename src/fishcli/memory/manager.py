@@ -1,3 +1,6 @@
+# @author yujun
+# 文件职责：长期记忆管理器：基于 SQLite 的记忆存取、去重、过期清理、召回排序与配额淘汰。
+
 from __future__ import annotations
 
 import hashlib

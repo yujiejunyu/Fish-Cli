@@ -1,3 +1,6 @@
+# @author yujun
+# 文件职责：图片引用处理：解析 @image: 引用为本地/远程图片的 base64 数据或 URL 消息。
+
 from __future__ import annotations
 
 import base64

@@ -1,3 +1,6 @@
+# @author yujun
+# 文件职责：MCP 工具列表、客户端注册与调用、stderr 抑制的单元测试。
+
 from __future__ import annotations
 
 import asyncio

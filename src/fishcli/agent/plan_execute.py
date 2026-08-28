@@ -1,3 +1,6 @@
+# @author yujun
+# 文件职责：计划执行智能体（PlanExecuteAgent）：按 DAG 计划逐任务调用 LLM 与工具执行并汇总结果。
+
 from __future__ import annotations
 
 import asyncio

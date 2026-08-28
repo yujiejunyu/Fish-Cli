@@ -1,3 +1,6 @@
+# @author yujun
+# 文件职责：配置模型与加载：定义 LLM/工具/MCP/记忆/策略等配置 dataclass，支持 JSON/.env 多层合并加载。
+
 from __future__ import annotations
 
 import json

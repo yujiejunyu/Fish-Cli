@@ -1,3 +1,6 @@
+# @author yujun
+# 文件职责：CLI 入口：基于 Typer 提供交互式 REPL、单次提问、doctor、serve、mcp 等子命令。
+
 """cli.py — FishCLI terminal AI agent CLI entry point.
 
 Inspired by Claude Code: a terminal-native AI agent that understands your

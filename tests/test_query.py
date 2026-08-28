@@ -1,3 +1,6 @@
+# @author yujun
+# 文件职责：查询引擎工具执行、技能注入与上下文压缩集成的单元测试。
+
 from __future__ import annotations
 
 import asyncio

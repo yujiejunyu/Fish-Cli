@@ -1,3 +1,6 @@
+# @author yujun
+# 文件职责：审计日志：记录工具调用的输入、结果与审批人，并对敏感字段脱敏。
+
 from __future__ import annotations
 
 import json

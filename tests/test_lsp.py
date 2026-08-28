@@ -1,3 +1,6 @@
+# @author yujun
+# 文件职责：LSP 文件诊断（语法检查）的单元测试。
+
 from __future__ import annotations
 
 from fishcli.lsp import diagnose_file

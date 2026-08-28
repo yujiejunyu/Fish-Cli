@@ -1,3 +1,6 @@
+# @author yujun
+# 文件职责：Git 忽略规则：排除环境、缓存与构建产物。
+
 .DS_Store
 .env
 .venv/

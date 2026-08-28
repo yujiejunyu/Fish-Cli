@@ -1,3 +1,6 @@
+# @author yujun
+# 文件职责：高层查询引擎（QueryEngine）：封装 Agent 与工具注册表，提供便捷的 ask() 编程接口。
+
 from __future__ import annotations
 
 import asyncio

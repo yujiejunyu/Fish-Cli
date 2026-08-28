@@ -1,3 +1,6 @@
+# @author yujun
+# 文件职责：命令守卫：在人工审批前快速拦截明显破坏性的 shell 命令。
+
 from __future__ import annotations
 
 import re
